@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+/* === Base Styles === */
+body {
+  font-family: 'Quicksand', 'Segoe UI', Arial, sans-serif;
+  background: #f6f0fa;
+  margin: 0;
+}
+
+/* === Main Container === */
+.todo-container {
+  background: #e6ddfb;
+  padding: 48px 36px 36px 36px;
+  border-radius: 22px;
+  width: 720px;
+  box-shadow: 0 4px 32px rgba(162, 89, 198, 0.10);
+  margin: 48px auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.7rem;
+  font-weight: bold;
+  margin-bottom: 32px;
+  color: #7c5fa3;
+}
+
+/* === Task Input Row === */
+.task-input {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 28px;
+  width: 100%;
+  justify-content: center;
+}
+
+#taskTitle, #dueDate, #priority {
+  flex: 1;
+  padding: 14px 18px;
+  border: 1.5px solid #bba6e8;
+  border-radius: 12px;
+  font-size: 1.15rem;
+  background: #ede3fa !important;
+  color: #7c5fa3 !important;
+  box-sizing: border-box;
+  font-family: 'Quicksand', 'Segoe UI', Arial, sans-serif;
+  outline: none;
+  transition: border 0.2s, background 0.2s;
+}
+#taskTitle:focus, #dueDate:focus, #priority:focus {
+  border: 1.5px solid #a18cd1;
+  background: #e6ddfb !important;
+  color: #7c5fa3 !important;
+}
+#taskTitle:-webkit-autofill, #dueDate:-webkit-autofill, #priority:-webkit-autofill {
+  box-shadow: 0 0 0 1000px #ede3fa inset !important;
+  -webkit-text-fill-color: #7c5fa3 !important;
+}
+#priority {
+  max-width: 150px;
+}
+
+button {
+  padding: 14px 22px;
+  cursor: pointer;
+  background: #d6c3f7;
+  color: #7c5fa3;
+  border: 1.5px solid #bba6e8;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: background 0.2s, color 0.2s;
+  margin-left: 0;
+  font-family: 'Quicksand', 'Segoe UI', Arial, sans-serif;
+}
+button:hover {
+  background: #bba6e8;
+  color: #fff;
+}
+
+/* === Task Card === */
+.task-box {
+  border: 2px solid #bba6e8;
+  padding: 28px 24px 20px 24px;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  background: #f6f0fa;
+  box-shadow: 0 2px 8px rgba(162,89,198,0.08);
+  font-size: 1.18rem;
+}
+
+/* === Progress Bar === */
+.progress-bar {
+  width: 100%;
+  height: 16px;
+  background: #e6ddfb;
+  border-radius: 8px;
+  margin: 16px 0 12px 0;
+  overflow: hidden;
+}
+.progress {
+  height: 100%;
+  width: 0%;
+  background: #26ff00;
+  border-radius: 8px;
+  transition: width 0.1s, background 0.1s;
+}
+
+/* === Task Actions === */
+.task-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
